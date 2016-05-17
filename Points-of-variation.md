@@ -1,0 +1,49 @@
+These variation points shall be taken into consideration to structure the software.
+
+- Controling the Knitting
+  - Desktop Software
+  - API
+    - REST
+    - Python Modules
+- Knitting machines
+  - KH-910 + 930 + 950, ...
+  - Pfaff
+  - ... ? There was one more
+  - Test/Mockup
+- Firmware
+  - knitic USB
+  - AYAB
+  - versions
+- shield
+- Maschenprobe
+  - width
+  - height
+  - length of yarn used (weight)
+- Controller
+  - Arduino + USB
+  - Raspberry Pi
+  - WeMos (WIFI)
+- Operating system
+  - Windows
+  - Mac (ordinary install)
+    - building new version without having a mac
+  - Linux
+  - portable version
+  - updating version
+- Language
+  - Python 3?
+  - QT ? 
+  - Kivy
+- knitting files (container format)
+  - Colors
+  - left/right knitting
+  - add mesh
+  - remove mesh
+  - picture software
+    - threshold + color
+    - grayscale picture
+    - avoid long lines
+- slider
+  - width of mesh
+- language
+  - EN, DE
