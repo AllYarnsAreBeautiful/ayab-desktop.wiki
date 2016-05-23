@@ -19,6 +19,7 @@ These variation points shall be taken into consideration to structure the softwa
   - width
   - height
   - length of yarn used (weight)
+- Maschenweite
 - Controller
   - Arduino + USB
   - Raspberry Pi
