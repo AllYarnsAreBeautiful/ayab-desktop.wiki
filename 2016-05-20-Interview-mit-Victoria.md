@@ -10,6 +10,7 @@ Knitting pattern
 - wenn man was zusammen näht, möchte man trozudem, dass die Muster sich treffen
   - einzelne Teile brauchen verbindungen b.z.w ein Teil kann eine Verbindung zu einer anderen Kante vonsich selbst haben
 - an die Seite bzw. zu Maschen bzw zu Maschenverbindungen muss ein Kommentar gesetzt werden können.
+  - es scheint sehr klar zu sein, dass es zu jeder "zeile" eine Maschenbeschreibung gibt und eine Beschreibung, wie man die Maschen mit der Nächsten Zeile verbindet.
 - Maschen können auch fallen gelassen werden.
 
 UI
