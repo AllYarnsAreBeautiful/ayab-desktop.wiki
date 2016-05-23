@@ -1,0 +1,2 @@
+[Knit baby monster pants](http://www.ravelry.com/patterns/library/machine-knit-baby-monster-pants)
+[Garnstudio Strickanleitungen zu verschiedenen Lochmustern](http://www.garnstudio.com/structures.php?cid=9&id=2)
