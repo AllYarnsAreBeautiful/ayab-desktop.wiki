@@ -32,7 +32,7 @@ Bild zu strickbarem Motiv machen
   1. Bei mehr als einer Farbe, Farbrepräsentanten wählen, diese werden zu Farbpalette
   2. Bild entsprechend Histogram und Anzahl der Farben in Farbbereiche teilen
   2. Farben den Farbbereichen im Bild zuweisen
-5. speichern und schließen, das Motiv wird in einer seperaten Datei für "Maschenmuster und Motive" abgespeichert
+5. Namen geben, speichern und schließen, das Motiv wird in einer seperaten Datei für "Maschenmuster und Motive" abgespeichert
 
 Maschenmuster erstellen
 ----------------
@@ -59,7 +59,7 @@ Maschenmuster erstellen
 8. Maschenoperationen oder Farben die bereits plaziert wurden, markieren und gemeinsam kopieren
 9. Die kopierten Maschenoperationen und Farben wieder einfügen
 10. der Punkt 9. kann beliebig oft wiederholt werden
-11. speichern und schließen, das Maschenmuster wird in einer seperaten Datei für "Maschenmuster und Motive" abgespeichert
+11. Namen geben, speichern und schließen, das Maschenmuster wird in einer seperaten Datei für "Maschenmuster und Motive" abgespeichert
 
 Motive oder Maschenmuster auf Schnittmuster plazieren
 ---------------------------
@@ -74,7 +74,7 @@ Motive oder Maschenmuster auf Schnittmuster plazieren
   5. Wiederholschema definieren.
 4. andere Motive oder Maschenmuster auswählen und 7.ii bis 7.v wiederholen
 5. Plazierungsinformationen können sowohl in maschenunabhängigen Maßen angegeben werden (relativ oder cm ist äquivalent) als auch auf Maschen angegeben werden(immer x Maschen vom Rand entfernt o.Ä.)
-6. speichern
+6. Namen geben und speichern
 
 
 Strickanleitung zu Bild machen
