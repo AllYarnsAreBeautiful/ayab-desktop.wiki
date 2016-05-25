@@ -9,6 +9,9 @@
   - ![](http://www.garnstudio.com/drops/symbols/293.gif) 1 Umschlag zwischen 2 M; 1 Umschlag, in der nächsten R den Umschlag NICHT verschränkt str, damit ein Loch gebildet wird. 
   - ![](http://www.garnstudio.com/drops/symbols/292.gif) 1 Umschlag, in der nächsten R den Umschlag verschränkt str, um ein Loch zu vermeiden 
 
+- Look at [Wikipedia](https://en.wikipedia.org/wiki/Knitting_abbreviations)
+
 Sources
+-------
 - http://www.garnstudio.com/pattern.php?id=7410&cid=9
 - http://www.garnstudio.com/pattern.php?id=7350&cid=9
