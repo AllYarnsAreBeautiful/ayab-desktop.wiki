@@ -43,3 +43,18 @@ Muster erstellen
 2. Muster erstellen, dimensionieren
 3. Im Pixelraster einzelne Pixel anklicken
 4. 
+
+Strickanleitung zu Bild machen
+------------------------------
+
+Wenn ich eine Strickanleitung als Datei gegeben habe, möchte ich ein Bild daraus generieren, das eine Vorschau ist.
+
+Bilder in Strickanleitungen tun
+-------------------------------
+
+Bilder können in Strickanleitungen enthalten sein, damit man sie mit weitergeben kann.
+
+Anleitungen komponieren
+-----------------------
+
+Eine Galerie von Anleitungen browsen und diese dann per Darg&Drop in die eigene Anleitung reinzeihen.
