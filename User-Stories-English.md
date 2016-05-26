@@ -19,3 +19,16 @@ Knit, knitting pattern given
 11. Bind off
 12. Done
 
+Convert image to knittable motif
+----------------------------------
+1. Open software
+2. Choose "create mesh pattern or motif"
+3. Import image (.svg should be possible)
+4. Move, rotate, mirror, scale, cut, crop image
+  - Choose dimension mode, in cm or by meshes 
+5. Choose number of colors
+  - If more than one color, choose color representatives and make a color palette out of these
+  - Sector image according to histogram into color sectors
+  - Assign colors from color palette to color sectors
+6. Name, save and close. The motif is saved in an extra file for "meshpatterns and motifs"
+
