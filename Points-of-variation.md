@@ -7,6 +7,8 @@ These variation points shall be taken into consideration to structure the softwa
     - Python Modules
 - Knitting machines
   - KH-910 + 930 + 950, ...
+    - different carriage types (K-Carriage, L-Carriage)
+    - Singlebed, Doublebed (Ribber extension)
   - Pfaff
   - ... ? There was one more
   - Test/Mockup
