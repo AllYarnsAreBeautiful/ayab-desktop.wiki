@@ -1,1 +1,1 @@
-- Wich decreases and increases are equivalent, which knit together are equivalent?
+- Which decreases and increases are equivalent, which knit together are equivalent?
