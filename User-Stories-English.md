@@ -85,3 +85,8 @@ Compose Instructions
 --------------------
 
 Choose from a gallery of examples and drag&drop them into your own masterpiece.
+
+Create Punch cards
+------------------
+
+Create punch cards for older machines and machines that are not hacked.
