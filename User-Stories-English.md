@@ -32,3 +32,56 @@ Convert image to knittable motif
   - Assign colors from color palette to color sectors
 6. Name, save and close. The motif is saved in an extra file for "meshpatterns and motifs"
 
+Create A Mesh pattern
+---------------------
+
+1. open software
+2. choose create mesh pattern or motive
+3. choose mesh patttern
+4. estimate dimensions of mesh pattern, grid shown
+5. choose numer of colors
+  1. if more than one color, choose color represenation
+  2. choose base color form palette
+  3. choose color from palette and fill mesches with color
+  4. click single meshes and color them
+6. Choose mesh instruction from list and place it on the grid
+7. mesh operations are
+  - knit mesh
+  - purl mesh
+  - [..., see ](https://github.com/AllYarnsAreBeautiful/ayab-desktop/wiki/2016-05-25---Knitting-pattern)
+8. copy mesh instructions
+9. insrert mesh instructions and colors that were copied to crate a bigger patter
+10. repeat 9. arbitrarily
+11. name and save the file, pesh patterns will be saved in an separate file
+
+Place image or mesh pattern on sewing pattern
+---------------------------------------------
+
+1. open software
+2. choose from sewing pattern list
+3. "example scarf"
+  1. input dimensions
+  2. choose motive of mesh pattern
+  3. motive is placed on sewing pattern
+  4. duplicate the motive and move it
+  5. define repetition scheme
+4. repeat 7.ii to 7.v if liked
+5. information about position can be
+  - dependent on meshes (i.e. for holes, zick-zack line, ...)
+  - absolute values in centimeters - i.e. the picture should be 10cm wide
+6. name and save
+
+Convert Knitting pattern to picture
+-----------------------------------
+
+If I have a knitting pattern as a file I would like to generate a picture from it so I can display the file in Explorer/finder/nautilus/html
+
+Put pictures into knitting pattern
+----------------------------------
+
+Pictures should be saved as files inside the instructions so one can transfer them with the instructions.
+
+Compose Instructions
+--------------------
+
+Choose from a gallery of examples and drag&drop them into your own masterpiece.
