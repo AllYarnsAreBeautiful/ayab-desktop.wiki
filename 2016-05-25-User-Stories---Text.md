@@ -1,3 +1,9 @@
+
+Obsolete, refer to **[the English version](https://github.com/AllYarnsAreBeautiful/ayab-desktop/wiki/User-Stories-English)**.
+
+-----
+
+
 Stricken gegeben Strickmuster
 -----------------------------
 
