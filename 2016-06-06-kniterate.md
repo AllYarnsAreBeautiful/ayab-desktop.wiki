@@ -1,0 +1,2 @@
+- File format is based on cnc machine code "tcode"
+- digit for every needle
