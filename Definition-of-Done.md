@@ -26,20 +26,30 @@ Milestone Plan
 Planning for the next 5 mile stones, a 36 points
 
 - Milestone 6
- - svg defs 
- - [create editor](https://github.com/AllYarnsAreBeautiful/ayab-desktop/issues/67)
+  - svg defs & rendering work **must have**
+  - [create editor](https://github.com/AllYarnsAreBeautiful/ayab-desktop/issues/67)
+    - rendering **must have**
+    - buttons **nice to have**
+  - Mock Up **must have**
+  - strickforum vorstellen **must have**
 - Milestone 7
- - 
+  - Knitting pattern printer to AYAB shield **must have**
+  - + editor: print to shield **nice to have**
+  - + editor: insert instructions, connect rows, remove instructions **must have**
+  - + editor: copy, select **nice to have**
 - Milestone 8
- - 
+  - build process for linux and windows and mac **must have**
+  - editor
 - Milestone 9
- - 
+  - localization **must have**
+  - printer + interactivity (increase, decrease) **must have**
 - Milestone 10
- - 
- - create tutorial videos
+  - buffer
+  - svg to knitting pattern from valentia
+  - create tutorial videos
 - Milestone 11
-  - Vacation + emergency buffer
+   - vacation + emergency buffer
 - Milestone 12
-  - Vacation + emergency buffer
+   - vacation + emergency buffer
 - Milestone 13
 - Milestone 14
