@@ -5,6 +5,7 @@ General goals
   - works with knitting pattern
   - Gui to support knitting process
   - showing what needs to be done by hand
+  - kniterate plugin **nice to have**
 - Localization
   - support for ~ **must have**
   - all strings translated **nice to have**
@@ -47,6 +48,7 @@ Planning for the next 5 mile stones, a 36 points
   - <buffer> fixx all that is delayed **nice to have**
   - svg sewing pattern to knitting pattern (e.g. from valentia) **nice to have**
   - create tutorial videos **must have**
+  - kniterate plugin **nice to have**
 - Milestone 11
    - vacation + emergency buffer
 - Milestone 12
