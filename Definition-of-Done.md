@@ -44,9 +44,9 @@ Planning for the next 5 mile stones, a 36 points
   - localization **must have**
   - printer + interactivity (increase, decrease) **must have**
 - Milestone 10
-  - buffer
-  - svg to knitting pattern from valentia
-  - create tutorial videos
+  - <buffer> fixx all that is delayed **nice to have**
+  - svg sewing pattern to knitting pattern (e.g. from valentia) **nice to have**
+  - create tutorial videos **must have**
 - Milestone 11
    - vacation + emergency buffer
 - Milestone 12
