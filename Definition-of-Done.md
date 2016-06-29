@@ -4,6 +4,7 @@ General goals
 - Knitter(Printer) for KH-910 **must have**
   - works with knitting pattern
   - Gui to support knitting process
+  - showing what needs to be done by hand
 - Localization
   - support for ~ **must have**
   - all strings translated **nice to have**
@@ -16,6 +17,29 @@ General goals
   - for gauge: create meshes
 
 Could happen:
-- restructure library
+- restructure libraries
 
-Milestone
+Milestone Plan
+==============
+
+5 first mile stones: 181  
+Planning for the next 5 mile stones, a 36 points
+
+- Milestone 6
+ - svg defs 
+ - [create editor](https://github.com/AllYarnsAreBeautiful/ayab-desktop/issues/67)
+- Milestone 7
+ - 
+- Milestone 8
+ - 
+- Milestone 9
+ - 
+- Milestone 10
+ - 
+ - create tutorial videos
+- Milestone 11
+  - Vacation + emergency buffer
+- Milestone 12
+  - Vacation + emergency buffer
+- Milestone 13
+- Milestone 14
