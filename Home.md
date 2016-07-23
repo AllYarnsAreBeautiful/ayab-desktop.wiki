@@ -1,4 +1,4 @@
-<img src="/img/ayab_logo.jpg">
+<img src="AllYarnsAreBeautiful/ayab-desktop/wiki/img/ayab_logo.jpg">
 
 # [English](english/Home) / [Deutsch](deutsch/Home)
 
