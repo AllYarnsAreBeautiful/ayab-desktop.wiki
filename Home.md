@@ -4,7 +4,7 @@
 
 # [Development](Development)
 
-# [FAQ](FAQ)
+# [FAQ](http://ayab-knitting.com/faq/)
 
 This page is part of / Diese Seite ist Teil von [www.ayab-knitting.com](http://www.ayab-knitting.com/)
 
