@@ -1,6 +1,6 @@
 <img src="https://raw.githubusercontent.com/wiki/AllYarnsAreBeautiful/ayab-desktop/img/ayab_logo.jpg">
 
-# [English](english/Home) / [Deutsch](deutsch/Home)
+# [English](English) / [Deutsch](Deutsch)
 
 # [Development](Development)
 
