@@ -1,3 +1,15 @@
-@fbz - knitting font package for latex
+People Organizations & Projects
+-------------------------------
+
+- @fbz - knitting font package for latex
+- [Russian Startup that creates](http://sheepontheship.ru/sviazat-sviter/#constr)
+- [Kniterate](http://kniterate.com/) A startup in Spain that creates an open-source knitting machine
+
+Discussion Groups & Chats
+-------------------------
 
 [Strickforum](strickforum.de/forum)
+
+
+Other Overview Sites Lie This
+-----------------------------
