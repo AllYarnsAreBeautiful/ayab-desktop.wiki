@@ -11,5 +11,6 @@ Discussion Groups & Chats
 [Strickforum](strickforum.de/forum)
 
 
-Other Overview Sites Lie This
+Other Overview Sites Like This
 -----------------------------
+[Top Pattern Creation Software](http://www.toptenreviews.com/software/home/best-pattern-making-software/) - Many software products which focus on designing patterns. Many for knitting. 
