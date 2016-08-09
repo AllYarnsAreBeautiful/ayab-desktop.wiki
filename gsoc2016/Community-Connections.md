@@ -6,6 +6,7 @@ People Organizations & Projects
 - [Kniterate](http://kniterate.com/) A startup in Spain that creates an open-source knitting machine
 - [Adafruit](https://github.com/adafruit/knitting_machine)
 - [List of hacks](https://github.com/fossasia/knitapps/issues/10)
+- [knitty from Bamberg](https://www.hackerspace-bamberg.de/Knitty)
 
 Discussion Groups & Chats
 -------------------------
