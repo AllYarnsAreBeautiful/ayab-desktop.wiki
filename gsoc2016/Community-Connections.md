@@ -7,6 +7,7 @@ People Organizations & Projects
 - [Adafruit](https://github.com/adafruit/knitting_machine)
 - [List of hacks](https://github.com/fossasia/knitapps/issues/10)
 - [knitty from Bamberg](https://www.hackerspace-bamberg.de/Knitty)
+- [Valentina Project](http://valentina-project.org/) sewing patterns for clothes
 
 Discussion Groups & Chats
 -------------------------
