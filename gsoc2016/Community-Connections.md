@@ -10,7 +10,7 @@ People Organizations & Projects
 Discussion Groups & Chats
 -------------------------
 
-[Strickforum](strickforum.de/forum)
+[Strickforum](http://strickforum.de/forum)
 
 
 Other Overview Sites Like This
